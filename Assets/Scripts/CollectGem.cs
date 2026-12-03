@@ -12,9 +12,13 @@ public class CollectGem : MonoBehaviour
     GemCounter gemCounter;
     AudioSource sfx;
     bool isCollected;
+
+    Rigidbody rb;
     private void Start()
     {
-        thisGem = gems[Random.Range(0, gems.Length - 1)];
+        //rb = thisGem.GetComponent<Rigidbody>();
+
+        thisGem = gems[Random.Range(0, gems.Length)];
         thisGem.SetActive(true);
         player = GameObject.FindGameObjectWithTag("Player");
         gemCounter = player.GetComponent<GemCounter>();
@@ -22,6 +26,7 @@ public class CollectGem : MonoBehaviour
         StartCoroutine(TriggerOn());
     }
 
+    
     private void Update()
     {
         if (Vector3.Distance(transform.position, player.transform.position) < floatDistance && Vector3.Distance(transform.position, player.transform.position) > 0.05f && !isCollected)
@@ -31,21 +36,32 @@ public class CollectGem : MonoBehaviour
             transform.position = Vector3.MoveTowards(transform.position, player.transform.position, step);
         }
     }
-
+    
+/*
+    private void FixedUpdate()
+    {
+        float distPercent = Mathf.Clamp(Vector3.Distance(transform.position, player.transform.position) / floatDistance, 0.25f, 1f);
+        step = speed * distPercent * Time.deltaTime;
+        rb.MovePosition(Vector3.MoveTowards(transform.position, player.transform.position, step));
+    }
+    */
     private void OnTriggerStay(Collider other)
     {
-        if (!isCollected)
+        if (other.CompareTag("Player"))
         {
-            sfx.Play();
-            gemCounter.UpdateGemCounter();
-            StartCoroutine(collectRoutine());
-            GetComponent<BoxCollider>().enabled = false;
-            isCollected = true;
+            if (!isCollected)
+            {
+                sfx.Play();
+                gemCounter.UpdateGemCounter();
+                StartCoroutine(CollectRoutine());
+                GetComponent<BoxCollider>().enabled = false;
+                isCollected = true;
+                thisGem.GetComponentInParent<GemMoveToward>().isCollected = true;
+            }
         }
-
     }
 
-    IEnumerator collectRoutine()
+    IEnumerator CollectRoutine()
     {
         thisGem.GetComponent<Animation>().Play("GemCollectAnim");
         yield return new WaitForSeconds(thisGem.GetComponent<Animation>()["GemCollectAnim"].length);

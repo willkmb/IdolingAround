@@ -96,6 +96,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -117,9 +119,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!64 &2498729785371705367
 MeshCollider:
@@ -185,6 +189,6 @@ MonoBehaviour:
   BrokenVase: {fileID: 7437490971368860960, guid: 51c1cf93c575cb94db4cac77068a2078, type: 3}
   speedToBreak: 2
   decaysOverTime: 1
-  timeUntilObjDecay: 10
   gem: {fileID: 533971443624139620, guid: 7d7e16b4329304b41b7d8b8c1e92250d, type: 3}
   spawnGem: 1
+  gemSpawnAmount: 1

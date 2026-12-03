@@ -9,6 +9,7 @@ public class BreakVase : MonoBehaviour
 
     [SerializeField] GameObject gem;
     [SerializeField] bool spawnGem;
+    [SerializeField] float gemSpawnAmount;
 
     bool hasSpawned;
     Vector3 velocityUpdate;
@@ -21,7 +22,13 @@ public class BreakVase : MonoBehaviour
                 (collision.gameObject.GetComponent<Rigidbody>() != null && collision.gameObject.GetComponent<Rigidbody>().linearVelocity.magnitude >= speedToBreak))
             {
                 BrokenVase = Instantiate(BrokenVase, this.transform.position, this.transform.rotation);
-                if(spawnGem) { gem = Instantiate(gem, new Vector3(this.transform.position.x, this.transform.position.y + 0.25f, this.transform.position.z), Quaternion.identity); }
+                if(spawnGem) 
+                {
+                    for (int i = 1; i <= gemSpawnAmount; i++)
+                    {
+                        gem = Instantiate(gem, new Vector3(this.transform.position.x + i / 2, this.transform.position.y + 0.25f, this.transform.position.z + i / 2), Quaternion.identity);
+                    }
+                }
                 BrokenVase.GetComponent<PotSmash>().decaysOverTime = decaysOverTime;
                 BrokenVase.GetComponent<PotSmash>().potVelocity = velocityUpdate;
                 hasSpawned = true;
