@@ -12,4 +12,10 @@ public class GemCounter : MonoBehaviour
         gems++;
         gemText.text = gems.ToString();
     }
+
+    public void UpdateCounterExternal(int cost)
+    {
+        gems -= cost;
+        gemText.text = gems.ToString();
+    }
 }
