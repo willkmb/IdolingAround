@@ -18,7 +18,7 @@ RenderSettings:
   m_FogColor: {r: 0.31764707, g: 0.50980395, b: 0.36468723, a: 1}
   m_FogMode: 1
   m_FogDensity: 0.03
-  m_LinearFogStart: 4.26
+  m_LinearFogStart: -3
   m_LinearFogEnd: 58.91
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
@@ -11427,6 +11427,7 @@ GameObject:
   - component: {fileID: 33475586}
   - component: {fileID: 33475585}
   - component: {fileID: 33475584}
+  - component: {fileID: 33475587}
   m_Layer: 6
   m_Name: Spot Light (8)
   m_TagString: Untagged
@@ -11558,6 +11559,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &33475587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 33475582}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &33652979
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17307,6 +17326,8 @@ GameObject:
   - component: {fileID: 66650385}
   - component: {fileID: 66650384}
   - component: {fileID: 66650383}
+  - component: {fileID: 66650386}
+  - component: {fileID: 66650387}
   m_Layer: 6
   m_Name: Spot Light
   m_TagString: Untagged
@@ -17384,7 +17405,7 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.99607843, g: 1, b: 0.6, a: 1}
-  m_Intensity: 3900.1
+  m_Intensity: 3000
   m_Range: 6.1
   m_SpotAngle: 38.086853
   m_InnerSpotAngle: 12.067415
@@ -17438,6 +17459,42 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &66650386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 66650381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
+--- !u!114 &66650387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 66650381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1 &67295227
 GameObject:
   m_ObjectHideFlags: 0
@@ -21144,6 +21201,7 @@ GameObject:
   - component: {fileID: 82699023}
   - component: {fileID: 82699022}
   - component: {fileID: 82699021}
+  - component: {fileID: 82699024}
   m_Layer: 6
   m_Name: Spot Light (23)
   m_TagString: Untagged
@@ -21275,6 +21333,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &82699024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 82699019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &82811075
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -92757,6 +92833,7 @@ GameObject:
   - component: {fileID: 385256019}
   - component: {fileID: 385256018}
   - component: {fileID: 385256017}
+  - component: {fileID: 385256020}
   m_Layer: 6
   m_Name: Spot Light (5)
   m_TagString: Untagged
@@ -92888,6 +92965,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &385256020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 385256015}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &385519962
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -101363,6 +101458,7 @@ GameObject:
   - component: {fileID: 423008395}
   - component: {fileID: 423008394}
   - component: {fileID: 423008393}
+  - component: {fileID: 423008396}
   m_Layer: 6
   m_Name: Spot Light (32)
   m_TagString: Untagged
@@ -101494,6 +101590,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &423008396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 423008391}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &423090040
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -108989,6 +109103,7 @@ GameObject:
   - component: {fileID: 460143273}
   - component: {fileID: 460143272}
   - component: {fileID: 460143271}
+  - component: {fileID: 460143274}
   m_Layer: 6
   m_Name: Spot Light (28)
   m_TagString: Untagged
@@ -109120,6 +109235,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &460143274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 460143269}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &460174868
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -112926,6 +113059,7 @@ GameObject:
   - component: {fileID: 475687870}
   - component: {fileID: 475687869}
   - component: {fileID: 475687868}
+  - component: {fileID: 475687871}
   m_Layer: 6
   m_Name: Spot Light (13)
   m_TagString: Untagged
@@ -113057,6 +113191,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &475687871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 475687866}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &475698847
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -127498,6 +127650,7 @@ GameObject:
   - component: {fileID: 549390546}
   - component: {fileID: 549390545}
   - component: {fileID: 549390544}
+  - component: {fileID: 549390547}
   m_Layer: 6
   m_Name: Spot Light (22)
   m_TagString: Untagged
@@ -127629,6 +127782,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &549390547
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 549390542}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!4 &549673128 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5586311315552371565, guid: 118802091eb35f744ac7e2bfaa3960c2, type: 3}
@@ -141304,6 +141475,7 @@ GameObject:
   - component: {fileID: 616482354}
   - component: {fileID: 616482353}
   - component: {fileID: 616482352}
+  - component: {fileID: 616482355}
   m_Layer: 6
   m_Name: Spot Light (14)
   m_TagString: Untagged
@@ -141435,6 +141607,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &616482355
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 616482350}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &616520755
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -142714,6 +142904,7 @@ GameObject:
   - component: {fileID: 623356994}
   - component: {fileID: 623356993}
   - component: {fileID: 623356992}
+  - component: {fileID: 623356995}
   m_Layer: 6
   m_Name: Spot Light (4)
   m_TagString: Untagged
@@ -142845,6 +143036,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &623356995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 623356990}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &623826475
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -146976,6 +147185,7 @@ GameObject:
   - component: {fileID: 641683564}
   - component: {fileID: 641683563}
   - component: {fileID: 641683562}
+  - component: {fileID: 641683565}
   m_Layer: 6
   m_Name: Spot Light (29)
   m_TagString: Untagged
@@ -147107,6 +147317,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &641683565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 641683560}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!4 &641822527 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5945878971052201389, guid: e43a13435a432ce45bd1256164407aeb, type: 3}
@@ -172814,6 +173042,7 @@ GameObject:
   - component: {fileID: 763368702}
   - component: {fileID: 763368701}
   - component: {fileID: 763368700}
+  - component: {fileID: 763368703}
   m_Layer: 6
   m_Name: Spot Light (17)
   m_TagString: Untagged
@@ -172945,6 +173174,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &763368703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 763368698}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &763379439
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -182796,6 +183043,7 @@ GameObject:
   - component: {fileID: 809808529}
   - component: {fileID: 809808528}
   - component: {fileID: 809808527}
+  - component: {fileID: 809808530}
   m_Layer: 6
   m_Name: Spot Light (30)
   m_TagString: Untagged
@@ -182927,6 +183175,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &809808530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 809808525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!4 &809961813 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 325149703173591346, guid: 1a8d71f2602b96a4184724b4ab45b37b, type: 3}
@@ -208767,6 +209033,8 @@ GameObject:
   - component: {fileID: 937688504}
   - component: {fileID: 937688503}
   - component: {fileID: 937688502}
+  - component: {fileID: 937688505}
+  - component: {fileID: 937688506}
   m_Layer: 6
   m_Name: Spot Light (20)
   m_TagString: Untagged
@@ -208844,7 +209112,7 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.99607843, g: 1, b: 0.6, a: 1}
-  m_Intensity: 319.1
+  m_Intensity: 200
   m_Range: 74
   m_SpotAngle: 79.317184
   m_InnerSpotAngle: 53.297752
@@ -208898,6 +209166,42 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &937688505
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 937688500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
+--- !u!114 &937688506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 937688500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1 &937839529
 GameObject:
   m_ObjectHideFlags: 0
@@ -209432,6 +209736,7 @@ GameObject:
   - component: {fileID: 939371924}
   - component: {fileID: 939371923}
   - component: {fileID: 939371922}
+  - component: {fileID: 939371925}
   m_Layer: 6
   m_Name: Spot Light (10)
   m_TagString: Untagged
@@ -209563,6 +209868,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &939371925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 939371920}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!4 &939379811 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 9061663045855185110, guid: 2739d20b916a00f48b3e543e66ac2187, type: 3}
@@ -212642,6 +212965,7 @@ GameObject:
   - component: {fileID: 958291000}
   - component: {fileID: 958290999}
   - component: {fileID: 958290998}
+  - component: {fileID: 958291001}
   m_Layer: 6
   m_Name: Spot Light (19)
   m_TagString: Untagged
@@ -212773,6 +213097,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &958291001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 958290996}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &959043964
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -215050,6 +215392,7 @@ GameObject:
   - component: {fileID: 970380275}
   - component: {fileID: 970380274}
   - component: {fileID: 970380273}
+  - component: {fileID: 970380276}
   m_Layer: 6
   m_Name: Spot Light (25)
   m_TagString: Untagged
@@ -215181,6 +215524,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &970380276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 970380271}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &970451610
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -249743,6 +250104,7 @@ GameObject:
   - component: {fileID: 1134156730}
   - component: {fileID: 1134156729}
   - component: {fileID: 1134156728}
+  - component: {fileID: 1134156731}
   m_Layer: 6
   m_Name: Spot Light (16)
   m_TagString: Untagged
@@ -249874,6 +250236,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1134156731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1134156726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1134402527
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -268498,6 +268878,7 @@ GameObject:
   - component: {fileID: 1231152821}
   - component: {fileID: 1231152820}
   - component: {fileID: 1231152819}
+  - component: {fileID: 1231152822}
   m_Layer: 6
   m_Name: Spot Light (2)
   m_TagString: Untagged
@@ -268629,6 +269010,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1231152822
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1231152817}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1231312465
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -271462,6 +271861,7 @@ GameObject:
   - component: {fileID: 1241676193}
   - component: {fileID: 1241676192}
   - component: {fileID: 1241676191}
+  - component: {fileID: 1241676194}
   m_Layer: 6
   m_Name: Spot Light (33)
   m_TagString: Untagged
@@ -271593,6 +271993,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1241676194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1241676189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1242332135
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -275051,6 +275469,7 @@ GameObject:
   - component: {fileID: 1260158566}
   - component: {fileID: 1260158565}
   - component: {fileID: 1260158564}
+  - component: {fileID: 1260158567}
   m_Layer: 6
   m_Name: Spot Light (24)
   m_TagString: Untagged
@@ -275182,6 +275601,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1260158567
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1260158562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1260334821
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -314084,6 +314521,8 @@ GameObject:
   - component: {fileID: 1416774310}
   - component: {fileID: 1416774309}
   - component: {fileID: 1416774308}
+  - component: {fileID: 1416774311}
+  - component: {fileID: 1416774312}
   m_Layer: 6
   m_Name: Spot Light (1)
   m_TagString: Untagged
@@ -314161,7 +314600,7 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.99607843, g: 1, b: 0.6, a: 1}
-  m_Intensity: 722
+  m_Intensity: 500
   m_Range: 74
   m_SpotAngle: 38.086853
   m_InnerSpotAngle: 12.067415
@@ -314215,6 +314654,42 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1416774311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1416774306}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
+--- !u!114 &1416774312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1416774306}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1417308065
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -319090,6 +319565,7 @@ GameObject:
   - component: {fileID: 1443789000}
   - component: {fileID: 1443788999}
   - component: {fileID: 1443788998}
+  - component: {fileID: 1443789001}
   m_Layer: 6
   m_Name: Spot Light (18)
   m_TagString: Untagged
@@ -319221,6 +319697,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1443789001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1443788996}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!4 &1443885209 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5945878971052201389, guid: e43a13435a432ce45bd1256164407aeb, type: 3}
@@ -319394,6 +319888,7 @@ GameObject:
   - component: {fileID: 1445397758}
   - component: {fileID: 1445397757}
   - component: {fileID: 1445397756}
+  - component: {fileID: 1445397759}
   m_Layer: 6
   m_Name: Spot Light (31)
   m_TagString: Untagged
@@ -319525,6 +320020,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1445397759
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1445397754}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!4 &1445487646 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4108837922196899303, guid: 75868045700e59f45ae55e8f1b5d257b, type: 3}
@@ -321926,6 +322439,7 @@ GameObject:
   - component: {fileID: 1452960409}
   - component: {fileID: 1452960408}
   - component: {fileID: 1452960407}
+  - component: {fileID: 1452960410}
   m_Layer: 6
   m_Name: Spot Light (15)
   m_TagString: Untagged
@@ -322057,6 +322571,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1452960410
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1452960405}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1452989749
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -346602,6 +347134,7 @@ GameObject:
   - component: {fileID: 1557388649}
   - component: {fileID: 1557388648}
   - component: {fileID: 1557388647}
+  - component: {fileID: 1557388650}
   m_Layer: 6
   m_Name: Spot Light (3)
   m_TagString: Untagged
@@ -346733,6 +347266,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1557388650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1557388645}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1 &1557735995
 GameObject:
   m_ObjectHideFlags: 0
@@ -366183,6 +366734,7 @@ GameObject:
   - component: {fileID: 1649819263}
   - component: {fileID: 1649819262}
   - component: {fileID: 1649819261}
+  - component: {fileID: 1649819264}
   m_Layer: 6
   m_Name: Spot Light (6)
   m_TagString: Untagged
@@ -366314,6 +366866,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1649819264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1649819259}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1 &1649833905
 GameObject:
   m_ObjectHideFlags: 0
@@ -377171,6 +377741,7 @@ GameObject:
   - component: {fileID: 1706451749}
   - component: {fileID: 1706451748}
   - component: {fileID: 1706451747}
+  - component: {fileID: 1706451750}
   m_Layer: 6
   m_Name: Spot Light (26)
   m_TagString: Untagged
@@ -377302,6 +377873,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1706451750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1706451745}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1706952793
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -403876,6 +404465,7 @@ GameObject:
   - component: {fileID: 1842975558}
   - component: {fileID: 1842975557}
   - component: {fileID: 1842975556}
+  - component: {fileID: 1842975559}
   m_Layer: 6
   m_Name: Spot Light (12)
   m_TagString: Untagged
@@ -404007,6 +404597,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1842975559
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1842975554}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1843451865
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -410641,6 +411249,7 @@ GameObject:
   - component: {fileID: 1877199944}
   - component: {fileID: 1877199943}
   - component: {fileID: 1877199942}
+  - component: {fileID: 1877199945}
   m_Layer: 6
   m_Name: Spot Light (9)
   m_TagString: Untagged
@@ -410772,6 +411381,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1877199945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1877199940}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1 &1877895937
 GameObject:
   m_ObjectHideFlags: 0
@@ -411066,6 +411693,7 @@ GameObject:
   - component: {fileID: 1878791088}
   - component: {fileID: 1878791087}
   - component: {fileID: 1878791086}
+  - component: {fileID: 1878791089}
   m_Layer: 6
   m_Name: Spot Light (34)
   m_TagString: Untagged
@@ -411197,6 +411825,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1878791089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1878791084}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1878796799
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -412812,6 +413458,7 @@ GameObject:
   - component: {fileID: 1886615420}
   - component: {fileID: 1886615419}
   - component: {fileID: 1886615418}
+  - component: {fileID: 1886615421}
   m_Layer: 6
   m_Name: Spot Light (27)
   m_TagString: Untagged
@@ -412943,6 +413590,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1886615421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1886615416}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1886660868
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -421044,6 +421709,7 @@ GameObject:
   - component: {fileID: 1930375676}
   - component: {fileID: 1930375675}
   - component: {fileID: 1930375674}
+  - component: {fileID: 1930375677}
   m_Layer: 6
   m_Name: Spot Light (7)
   m_TagString: Untagged
@@ -421175,6 +421841,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1930375677
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1930375672}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1930474274
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -435105,6 +435789,7 @@ GameObject:
   - component: {fileID: 1984350359}
   - component: {fileID: 1984350358}
   - component: {fileID: 1984350357}
+  - component: {fileID: 1984350360}
   m_Layer: 6
   m_Name: Spot Light (21)
   m_TagString: Untagged
@@ -435236,6 +435921,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1984350360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1984350355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &1984496965
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -463874,6 +464577,7 @@ GameObject:
   - component: {fileID: 2102648555}
   - component: {fileID: 2102648554}
   - component: {fileID: 2102648553}
+  - component: {fileID: 2102648556}
   m_Layer: 6
   m_Name: Spot Light (11)
   m_TagString: Untagged
@@ -464005,6 +464709,24 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2102648556
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102648551}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01305e6956167b48802ddd686cc5a3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinCookieScript
+  minAngle: 31
+  maxAngle: 50
+  minSizeSpeed: 0.1
+  maxSizeSpeed: 0.3
+  minSpinSpeed: 3
+  maxSpinSpeed: 8
 --- !u!1001 &2102759879
 PrefabInstance:
   m_ObjectHideFlags: 0
