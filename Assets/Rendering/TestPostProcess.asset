@@ -172,10 +172,10 @@ MonoBehaviour:
   active: 1
   temperature:
     m_OverrideState: 1
-    m_Value: 31.8
+    m_Value: 33
   tint:
     m_OverrideState: 1
-    m_Value: 27.5
+    m_Value: 39
 --- !u!114 &-4413847918144246233
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -372,19 +372,19 @@ MonoBehaviour:
   active: 1
   postExposure:
     m_OverrideState: 1
-    m_Value: 1.46
+    m_Value: 1.25
   contrast:
     m_OverrideState: 1
     m_Value: 25
   colorFilter:
     m_OverrideState: 1
-    m_Value: {r: 1.0896292, g: 1.0896292, b: 1.5503447, a: 1}
+    m_Value: {r: 1.068443, g: 1.107624, b: 1.5621372, a: 1}
   hueShift:
     m_OverrideState: 1
-    m_Value: 5
+    m_Value: -3
   saturation:
     m_OverrideState: 1
-    m_Value: -1
+    m_Value: 19
 --- !u!114 &-100920997033934598
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -691,7 +691,7 @@ MonoBehaviour:
   red:
     m_OverrideState: 1
     m_Value:
-      <length>k__BackingField: 2
+      <length>k__BackingField: 3
       m_Loop: 0
       m_ZeroValue: 0
       m_Range: 1
@@ -702,6 +702,15 @@ MonoBehaviour:
           time: 0
           value: 0
           inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 0.6120907
+          value: 0.6755319
+          inSlope: 1
           outSlope: 1
           tangentMode: 0
           weightedMode: 0
@@ -770,8 +779,8 @@ MonoBehaviour:
           inWeight: 0
           outWeight: 0
         - serializedVersion: 3
-          time: 0.17482518
-          value: 0.2781955
+          time: 0.12594458
+          value: 0.28723407
           inSlope: 1.3704197
           outSlope: 1.3704197
           tangentMode: 0
@@ -779,8 +788,8 @@ MonoBehaviour:
           inWeight: 0
           outWeight: 0
         - serializedVersion: 3
-          time: 0.4160839
-          value: 0.5263158
+          time: 0.40806046
+          value: 0.7180851
           inSlope: 1
           outSlope: 1
           tangentMode: 0
@@ -802,13 +811,31 @@ MonoBehaviour:
   hueVsHue:
     m_OverrideState: 1
     m_Value:
-      <length>k__BackingField: 0
+      <length>k__BackingField: 2
       m_Loop: 1
       m_ZeroValue: 0.5
       m_Range: 1
       m_Curve:
         serializedVersion: 2
-        m_Curve: []
+        m_Curve:
+        - serializedVersion: 3
+          time: 0.25944585
+          value: 0.47340423
+          inSlope: -0.054146502
+          outSlope: -0.054146502
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 0.46347606
+          value: 0.5
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
@@ -823,8 +850,8 @@ MonoBehaviour:
         serializedVersion: 2
         m_Curve:
         - serializedVersion: 3
-          time: 0.08506224
-          value: 0.53679657
+          time: 0.108312346
+          value: 0.62234044
           inSlope: 0
           outSlope: 0
           tangentMode: 0
@@ -832,8 +859,8 @@ MonoBehaviour:
           inWeight: 0
           outWeight: 0
         - serializedVersion: 3
-          time: 0.21576764
-          value: 0.4199134
+          time: 0.27959698
+          value: 0.4787234
           inSlope: 0
           outSlope: 0
           tangentMode: 0
@@ -841,8 +868,8 @@ MonoBehaviour:
           inWeight: 0
           outWeight: 0
         - serializedVersion: 3
-          time: 0.8278008
-          value: 0.6666666
+          time: 0.790932
+          value: 0.62765956
           inSlope: 0
           outSlope: 0
           tangentMode: 0
@@ -866,15 +893,42 @@ MonoBehaviour:
         m_PostInfinity: 2
         m_RotationOrder: 4
   lumVsSat:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value:
-      <length>k__BackingField: 2
+      <length>k__BackingField: 3
       m_Loop: 0
       m_ZeroValue: 0.5
       m_Range: 1
       m_Curve:
         serializedVersion: 2
-        m_Curve: []
+        m_Curve:
+        - serializedVersion: 3
+          time: 0.20403023
+          value: 0.45212764
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 0.53904283
+          value: 0.5106383
+          inSlope: 0.37456042
+          outSlope: 0.37456042
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 0.77581865
+          value: 0.45212764
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
