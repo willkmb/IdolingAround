@@ -12,15 +12,15 @@ ScharrOperators GetEdgeDetectionKernels()
     return kernels;
 }
 
-void DepthBasedOutlines_float(float2 screenUV,float2 px,float fadeStart,float fadeEnd,out float outlines)
+void DepthBasedOutlines_float(float2 screenUV, float2 px, float fadeStart, float fadeEnd, out float outlines)
 {
     outlines = 0;
-    #if defined(UNITY_DECLARE_DEPTH_TEXTURE_INCLUDED)
+#if defined(UNITY_DECLARE_DEPTH_TEXTURE_INCLUDED)
     ScharrOperators kernels = GetEdgeDetectionKernels();
-    
+
     float gx = 0;
     float gy = 0;
-    
+
     for (int i = -1; i <= 1; i++)
     {
         for (int j = -1; j <= 1; j++)
@@ -31,23 +31,27 @@ void DepthBasedOutlines_float(float2 screenUV,float2 px,float fadeStart,float fa
             gx += d * kernels.x[i + 1][j + 1];
             gy += d * kernels.y[i + 1][j + 1];
         }
-
     }
+
     float g = sqrt(gx * gx + gy * gy);
-    float depth = SampleSceneDepth(screenUV);
-    float distanceFade = 1.0 - smoothstep(fadeStart, fadeEnd, depth);
+
+    // Convert raw depth to distance from the camera in world units
+    float eyeDepth = LinearEyeDepth(SampleSceneDepth(screenUV), _ZBufferParams);
+    float distanceFade = 1.0 - smoothstep(fadeStart, fadeEnd, eyeDepth);
+
     outlines = step(0.2, g) * distanceFade;
 #endif
 }
 
-void NormalBasedOutlines_float(float2 ScreenUV, float2 px, float2 thresh, out float outlines)
+void NormalBasedOutlines_float(float2 ScreenUV, float2 px, float2 thresh, float fadeStart, float fadeEnd, out float outlines)
 {
     outlines = 0;
-    #if defined(UNITY_DECLARE_NORMALS_TEXTURE_INCLUDED)
+#if defined(UNITY_DECLARE_NORMALS_TEXTURE_INCLUDED) && defined(UNITY_DECLARE_DEPTH_TEXTURE_INCLUDED)
     ScharrOperators kernels = GetEdgeDetectionKernels();
     float gx = 0;
     float gy = 0;
     float3 cn = SampleSceneNormals(ScreenUV);
+
     for (int i = -1; i <= 1; i++)
     {
         for (int j = -1; j <= 1; j++)
@@ -59,9 +63,13 @@ void NormalBasedOutlines_float(float2 ScreenUV, float2 px, float2 thresh, out fl
             gx += dp * kernels.x[i + 1][j + 1];
             gy += dp * kernels.y[i + 1][j + 1];
         }
-
     }
+
     float g = sqrt(gx * gx + gy * gy);
-    outlines = step(thresh, g);
+
+    float eyeDepth = LinearEyeDepth(SampleSceneDepth(ScreenUV), _ZBufferParams);
+    float distanceFade = 1.0 - smoothstep(fadeStart, fadeEnd, eyeDepth);
+
+    outlines = step(thresh, g) * distanceFade;
 #endif
 }
