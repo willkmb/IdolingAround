@@ -12,6 +12,7 @@ public class CollectGem : MonoBehaviour
     GemCounter gemCounter;
     AudioSource sfx;
     bool isCollected;
+    float xOffset;
 
     Rigidbody rb;
     private void Start()
@@ -23,6 +24,7 @@ public class CollectGem : MonoBehaviour
         player = GameObject.FindGameObjectWithTag("Player");
         gemCounter = player.GetComponent<GemCounter>();
         sfx = GetComponent<AudioSource>();
+        xOffset = Random.Range(-2, 2);
         StartCoroutine(TriggerOn());
     }
 
