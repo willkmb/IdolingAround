@@ -10,10 +10,11 @@ GameObject:
   m_Component:
   - component: {fileID: 4118295928070567282}
   - component: {fileID: 9174667858470318907}
-  - component: {fileID: 5509229844968338755}
-  - component: {fileID: 4563559159590035674}
   - component: {fileID: 4854979273815308117}
-  m_Layer: 0
+  - component: {fileID: 5509229844968338755}
+  - component: {fileID: 1939281566984159238}
+  - component: {fileID: 4563559159590035674}
+  m_Layer: 7
   m_Name: GemCollectable
   m_TagString: Gem
   m_Icon: {fileID: 0}
@@ -55,12 +56,39 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 0.25, y: 0.75, z: 0.25}
   m_Center: {x: 0, y: 0.3, z: 0}
+--- !u!54 &4854979273815308117
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 533971443624139620}
+  serializedVersion: 5
+  m_Mass: 0.1
+  m_LinearDamping: 0
+  m_AngularDamping: 0
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 2
 --- !u!114 &5509229844968338755
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -82,6 +110,26 @@ MonoBehaviour:
   speed: 10
   step: 0.1
   floatDistance: 20
+  isCollected: 0
+--- !u!114 &1939281566984159238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 533971443624139620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1753369b1978f84458015ff5091652f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GemMoveToward
+  speed: 0
+  step: 0
+  floatDistance: 0
+  isCollected: 0
+  magnetForce: 25
+  maxSpeed: 5
+  magnetDelay: 5
 --- !u!82 &4563559159590035674
 AudioSource:
   m_ObjectHideFlags: 0
@@ -179,33 +227,6 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!54 &4854979273815308117
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 533971443624139620}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 1
-  m_Interpolate: 0
-  m_Constraints: 112
-  m_CollisionDetection: 2
 --- !u!1 &1284067638415224997
 GameObject:
   m_ObjectHideFlags: 0
@@ -215,9 +236,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7975330398941578980}
-  - component: {fileID: 5964791693530841169}
   - component: {fileID: 1766902523219261713}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Gem5RB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -240,33 +260,6 @@ Transform:
   - {fileID: 2486925803876519217}
   m_Father: {fileID: 4118295928070567282}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!54 &5964791693530841169
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1284067638415224997}
-  serializedVersion: 5
-  m_Mass: 100
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 64
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 112
-  m_CollisionDetection: 2
 --- !u!114 &1766902523219261713
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -274,7 +267,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1284067638415224997}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1753369b1978f84458015ff5091652f0, type: 3}
   m_Name: 
@@ -283,6 +276,9 @@ MonoBehaviour:
   step: 0.1
   floatDistance: 20
   isCollected: 0
+  magnetForce: 0
+  maxSpeed: 0
+  magnetDelay: 1
 --- !u!1 &2542922480340031413
 GameObject:
   m_ObjectHideFlags: 0
@@ -292,9 +288,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5455344541869658746}
-  - component: {fileID: 1972601928428333524}
   - component: {fileID: 5133209762085144773}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Gem4RB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -317,33 +312,6 @@ Transform:
   - {fileID: 3756216865101330566}
   m_Father: {fileID: 4118295928070567282}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!54 &1972601928428333524
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2542922480340031413}
-  serializedVersion: 5
-  m_Mass: 100
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 64
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 112
-  m_CollisionDetection: 2
 --- !u!114 &5133209762085144773
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -351,7 +319,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2542922480340031413}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1753369b1978f84458015ff5091652f0, type: 3}
   m_Name: 
@@ -360,6 +328,9 @@ MonoBehaviour:
   step: 0.1
   floatDistance: 20
   isCollected: 0
+  magnetForce: 0
+  maxSpeed: 0
+  magnetDelay: 1
 --- !u!1 &3801331919484229186
 GameObject:
   m_ObjectHideFlags: 0
@@ -369,9 +340,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4491663668226947719}
-  - component: {fileID: 4566773233695040528}
   - component: {fileID: 6182143880552420855}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Gem1RB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -394,33 +364,6 @@ Transform:
   - {fileID: 7480124922697932320}
   m_Father: {fileID: 4118295928070567282}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!54 &4566773233695040528
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3801331919484229186}
-  serializedVersion: 5
-  m_Mass: 100
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 64
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 112
-  m_CollisionDetection: 2
 --- !u!114 &6182143880552420855
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -428,7 +371,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3801331919484229186}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1753369b1978f84458015ff5091652f0, type: 3}
   m_Name: 
@@ -437,6 +380,9 @@ MonoBehaviour:
   step: 0.1
   floatDistance: 20
   isCollected: 0
+  magnetForce: 0
+  maxSpeed: 0
+  magnetDelay: 1
 --- !u!1 &5534282655070750154
 GameObject:
   m_ObjectHideFlags: 0
@@ -446,9 +392,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5009566377819307830}
-  - component: {fileID: 6410627830417050992}
   - component: {fileID: 5598167633684364755}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Gem2RB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -471,33 +416,6 @@ Transform:
   - {fileID: 8938517032811493713}
   m_Father: {fileID: 4118295928070567282}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!54 &6410627830417050992
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5534282655070750154}
-  serializedVersion: 5
-  m_Mass: 100
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 64
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 112
-  m_CollisionDetection: 2
 --- !u!114 &5598167633684364755
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -505,7 +423,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5534282655070750154}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1753369b1978f84458015ff5091652f0, type: 3}
   m_Name: 
@@ -514,6 +432,9 @@ MonoBehaviour:
   step: 0.1
   floatDistance: 20
   isCollected: 0
+  magnetForce: 0
+  maxSpeed: 0
+  magnetDelay: 1
 --- !u!1 &5671438674329545623
 GameObject:
   m_ObjectHideFlags: 0
@@ -523,9 +444,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5216281228251148707}
-  - component: {fileID: 6900878345435407050}
   - component: {fileID: 3340423403277048809}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Gem3RB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -548,33 +468,6 @@ Transform:
   - {fileID: 7778668155662873240}
   m_Father: {fileID: 4118295928070567282}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!54 &6900878345435407050
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5671438674329545623}
-  serializedVersion: 5
-  m_Mass: 100
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 64
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 112
-  m_CollisionDetection: 2
 --- !u!114 &3340423403277048809
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -582,7 +475,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5671438674329545623}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1753369b1978f84458015ff5091652f0, type: 3}
   m_Name: 
@@ -591,6 +484,9 @@ MonoBehaviour:
   step: 0.1
   floatDistance: 20
   isCollected: 0
+  magnetForce: 0
+  maxSpeed: 0
+  magnetDelay: 1
 --- !u!1001 &2001064701415973900
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -605,15 +501,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 751148844182514947, guid: ef7e47a33be9b2240a6d3c5461466d93, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 751148844182514947, guid: ef7e47a33be9b2240a6d3c5461466d93, type: 3}
       propertyPath: m_ExcludeLayers.m_Bits
-      value: 64
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6010807495594579027, guid: ef7e47a33be9b2240a6d3c5461466d93, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 7341092496428694937, guid: ef7e47a33be9b2240a6d3c5461466d93, type: 3}
       propertyPath: m_Name
       value: Gem1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7341092496428694937, guid: ef7e47a33be9b2240a6d3c5461466d93, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 7341092496428694937, guid: ef7e47a33be9b2240a6d3c5461466d93, type: 3}
       propertyPath: m_IsActive
@@ -715,8 +619,16 @@ PrefabInstance:
       value: Gem3
       objectReference: {fileID: 0}
     - target: {fileID: 579548047573875033, guid: e16ffb48ca79bab40ad4f94dca086f8c, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 579548047573875033, guid: e16ffb48ca79bab40ad4f94dca086f8c, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2437436944297891118, guid: e16ffb48ca79bab40ad4f94dca086f8c, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3155977703207329340, guid: e16ffb48ca79bab40ad4f94dca086f8c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -764,11 +676,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4000666210815084814, guid: e16ffb48ca79bab40ad4f94dca086f8c, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4000666210815084814, guid: e16ffb48ca79bab40ad4f94dca086f8c, type: 3}
       propertyPath: m_ExcludeLayers.m_Bits
-      value: 64
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -827,19 +739,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4925645919191712595, guid: f20981f528c66fd43b8455a9dca6b87c, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4925645919191712595, guid: f20981f528c66fd43b8455a9dca6b87c, type: 3}
       propertyPath: m_ExcludeLayers.m_Bits
-      value: 64
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6261365240167854313, guid: f20981f528c66fd43b8455a9dca6b87c, type: 3}
       propertyPath: m_Name
       value: Gem4
       objectReference: {fileID: 0}
     - target: {fileID: 6261365240167854313, guid: f20981f528c66fd43b8455a9dca6b87c, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6261365240167854313, guid: f20981f528c66fd43b8455a9dca6b87c, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6407274825398631629, guid: f20981f528c66fd43b8455a9dca6b87c, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 6902864569015451093, guid: f20981f528c66fd43b8455a9dca6b87c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -929,6 +849,10 @@ PrefabInstance:
       value: Gem2
       objectReference: {fileID: 0}
     - target: {fileID: 387331853699466110, guid: ddeb82bd8c0483c42b0e96b1384dd3ab, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 387331853699466110, guid: ddeb82bd8c0483c42b0e96b1384dd3ab, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -978,11 +902,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5034851643153706429, guid: ddeb82bd8c0483c42b0e96b1384dd3ab, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5034851643153706429, guid: ddeb82bd8c0483c42b0e96b1384dd3ab, type: 3}
       propertyPath: m_ExcludeLayers.m_Bits
-      value: 64
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6720989052157312033, guid: ddeb82bd8c0483c42b0e96b1384dd3ab, type: 3}
       propertyPath: m_Materials.Array.size
@@ -992,6 +916,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
       objectReference: {fileID: 2100000, guid: 8648a3b82c24e3a4fa16da2bc31f7ec1, type: 2}
+    - target: {fileID: 8281436263657166839, guid: ddeb82bd8c0483c42b0e96b1384dd3ab, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1043,9 +971,17 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
       objectReference: {fileID: 2100000, guid: 8648a3b82c24e3a4fa16da2bc31f7ec1, type: 2}
+    - target: {fileID: 4582551714293422896, guid: 12cd0d5d3b164544db04284e0843c12e, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 4746961317659585505, guid: 12cd0d5d3b164544db04284e0843c12e, type: 3}
       propertyPath: m_Name
       value: Gem5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4746961317659585505, guid: 12cd0d5d3b164544db04284e0843c12e, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 4746961317659585505, guid: 12cd0d5d3b164544db04284e0843c12e, type: 3}
       propertyPath: m_IsActive
@@ -1097,11 +1033,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6653258496863740636, guid: 12cd0d5d3b164544db04284e0843c12e, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6653258496863740636, guid: 12cd0d5d3b164544db04284e0843c12e, type: 3}
       propertyPath: m_ExcludeLayers.m_Bits
-      value: 64
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

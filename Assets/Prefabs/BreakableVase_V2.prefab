@@ -186,9 +186,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a043d0071ebe7d2498d5a20b967e5e83, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  BrokenVase: {fileID: 7437490971368860960, guid: 51c1cf93c575cb94db4cac77068a2078, type: 3}
+  brokenVase: {fileID: 7437490971368860960, guid: 51c1cf93c575cb94db4cac77068a2078, type: 3}
   speedToBreak: 2
   decaysOverTime: 1
-  gem: {fileID: 533971443624139620, guid: 7d7e16b4329304b41b7d8b8c1e92250d, type: 3}
+  gems:
+  - {fileID: 8237875852272650675, guid: 6b5aff6a0a062ca43b24f1781990b266, type: 3}
+  - {fileID: 8265387136884113755, guid: 2a01c31a8bd28a846b20a991d4c5a9f5, type: 3}
+  - {fileID: 1619007077000842933, guid: 264f2c4d33fda5f48a64652e381d4f5d, type: 3}
+  - {fileID: 223599675017080153, guid: 0e02e8baf45f33e4c9589d66dfa520c5, type: 3}
+  - {fileID: 4353358495457294729, guid: 65e77896218e6d544accb75010e9f65e, type: 3}
   spawnGem: 1
   gemSpawnAmount: 1
+  explodeGem: {fileID: 7498540036500571526, guid: 659a919c15e66b841a105dc2f96bc53d, type: 3}
